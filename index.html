@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos_EAD</title>
+    <link rel="icon" type="image/png" href="img/educa.png">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <div class="logo">🎓 Cursos_EAD</div>
+        </div>
+        <nav class="tabs">
+            <button class="tab-btn active" onclick="openTab(event, 'sobre')">SOBRE O PROJETO</button>
+            <button class="tab-btn" onclick="openTab(event, 'cursos')">CURSOS ONLINE</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- Aba Sobre -->
+        <section id="sobre" class="tab-content active">
+            <div class="hero">
+                <div class="hero-text">
+                    <h1>Conheça o Nosso Projeto de Faculdade</h1>
+                    <p>Este site foi criado como parte de um projeto de graduação, unindo tecnologia e impacto social.</p>
+                </div>
+                <div class="hero-img">
+                    <img src="img/educa.png" alt="Icone educação">
+                </div>
+            </div>
+
+            <div class="grid-info">
+                <div class="info-box">
+                    <h2>O que é este site?</h2>
+                    <p><strong>Este site é uma plataforma simples e acessível que reúne links de cursos online gratuitos e confiáveis. Seu objetivo é facilitar o acesso à educação a distância, organizando as informações de forma clara para que qualquer pessoa consiga encontrar oportunidades de aprendizado rapidamente.</strong></p>
+                </div>
+                <div class="info-box">
+                    <h1>
+                         Objetivos
+                    </h1>
+
+                    <ul class="lista-objetivos">
+                        <li>
+                            <img src="img/lampada.png" class="icon"> Promover o ensino à distância.
+                        </li>
+                        <li>
+                            <img src="img/livro.png" class="icon"> Integrar o Projeto com a Comunidade.
+                        </li>
+                        <li>
+                            <img src="img/link-quebrado.png" class="icon"> Reunir e centralizar links de cursos online gratuitos e confiáveis em um único lugar.
+                        </li>
+                        <li>
+                            <img src="img/questao.png" class="icon"> Ajudar pessoas que têm dificuldade em encontrar plataformas seguras para estudar.
+                        </li>
+                        <li>
+                            <img src="img/cerebro.png" class="icon"> Incentivar o desenvolvimento de habilidades, especialmente na área de tecnologia.
+                        </li>
+                        <li>
+                            <img src="img/atendimento-ao-cliente.png" class="icon"> Contribuir para a inclusão educacional e o desenvolvimento social.
+                        </li>
+                        <li>
+                            <img src="img/sistemas-de-ti.png" class="icon"> Desenvolver habilidades em TI.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="info-box">
+                    <h2>Por que ele foi criado?</h2>
+                    <p>
+                        <strong>
+                        Este site foi criado para ajudar pessoas que têm interesse em estudar, mas enfrentam dificuldades para encontrar cursos confiáveis na internet. A proposta é centralizar essas informações em um único lugar, tornando o acesso mais fácil, rápido e acessível, contribuindo para a inclusão educacional e o desenvolvimento social.
+                        </strong>
+                    </p>
+                </div>
+        </section>
+
+        <!-- Aba Cursos -->
+        <section id="cursos" class="tab-content">
+            <h2>Plataformas de Cursos Online</h2>
+            <div class="course-list">
+                <a href="https://www.coursera.org" target="_blank" class="course-link">Coursera</a>
+                <a href="https://www.udemy.com" target="_blank" class="course-link">Udemy</a>
+                <a href="https://www.alura.com.br" target="_blank" class="course-link">Alura</a>
+                <a href="https://www.khanacademy.org" target="_blank" class="course-link">Khan Academy</a>
+            </div>
+        </section>
+
+        <!-- Fim da seção de conteúdo anterior -->
+        </section> 
+
+        <!-- Mova o Rodapé para cá, antes do fechamento do main -->
+        <footer>
+            <div class="footer-content">
+                <p class="site-name">🎓 Cursos_EAD</p>
+                <p class="user-name">©2026 Gulherme Nunes Ribeiro</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <script>
+        function openTab(evt, tabName) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].classList.remove("active");
+            }
+            tablinks = document.getElementsByClassName("tab-btn");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
+</body>
+</html>

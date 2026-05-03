@@ -1,0 +1,199 @@
+:root {
+    --primary: #4A90E2;
+    --secondary: #A8DADC;
+    --bg: #F4F7F6;
+    --text: #333;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    background-image: url("fundo.png");
+    background-size: cover;        /* cobre a tela inteira */
+    background-position: center;   /* centraliza */
+    background-repeat: no-repeat;  /* não repete */
+    background-attachment: fixed;  /* efeito fixo */
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 1rem 0;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between; /* Move a logo para a esquerda e empurra o que houver para a direita */
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px; /* Adiciona um respiro nas laterais */
+}
+
+.logo { font-weight: bold; font-size: 1.5rem; color: #1D3557; }
+
+.search-bar input {
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+}
+
+.tabs {
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+    gap: 15px; /* Aumentei o espaço entre os botões */
+}
+
+.tab-btn {
+    padding: 12px 30px;
+    border: none;
+    background: #f0f0f0; /* Um cinza mais suave que o E0E0E0 */
+    color: #555;
+    cursor: pointer;
+    font-weight: 600;
+    border-radius: 50px; /* Bordas totalmente arredondadas (estilo pílula) */
+    transition: all 0.3s ease; /* Transição suave para todas as propriedades */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.tab-btn.active {
+    background: var(--primary);
+    color: white;
+    box-shadow: 0 4px 15px rgba(74, 144, 226, 0.3); /* Sombra colorida no botão ativo */
+}
+
+/* Estilo para o segundo botão ativo (Cursos) */
+.tab-btn:nth-child(2).active {
+    background: var(--secondary);
+    color: #1D3557;
+    box-shadow: 0 4px 15px rgba(168, 218, 220, 0.4);
+}
+
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+
+.hero {
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #e0f2f1 0%, #ffffff 100%);
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.hero-text h1 { font-size: 2.5rem; margin-bottom: 10px; }
+
+.grid-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.info-box { padding: 20px; border-top: 3px solid var(--primary); }
+
+.course-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.course-link {
+    padding: 15px;
+    background: #f9f9f9;
+    text-decoration: none;
+    color: var(--primary);
+    border-radius: 5px;
+    border-left: 5px solid var(--secondary);
+}
+
+p {
+    font-weight: 600;              /* negrito */
+    font-family: 'Segoe UI', sans-serif; /* fonte moderna */
+    line-height: 1.6;               /* espaçamento melhor */
+    color: #333;
+}
+
+.lista-objetivos {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.lista-objetivos li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.icon {
+    width: 25px;
+    height: 25px;
+}
+
+.icon-title {
+    width: 22px;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+.hero-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-img img {
+    max-width: 150px;
+}
+
+footer {
+    width: auto; /* Deixa o navegador calcular a largura com as margens */
+    padding: 10px 20px;
+    text-align: left;
+    background-color: #f5f3f3;
+    border-top: 1px solid #cfcdcd;
+    
+    /* O segredo está aqui: margens negativas */
+    /* Elas devem ser iguais ao padding que você deu ao seu .container */
+    margin-left: -40px; 
+    margin-right: -40px;
+    margin-bottom: -40px; /* Isso faz ele encostar no fundo do quadro branco */
+    margin-top: 20px;
+
+    /* Garante que o fundo cinza acompanhe o arredondamento do container */
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.footer-content .site-name {
+    font-weight: bold;
+    font-size: 1rem; /* Tamanho reduzido para um visual mais limpo */
+    color: #1D3557;
+    margin: 0;
+}
+
+.footer-content .user-name {
+    font-size: 0.8rem;
+    color: #555;
+    margin: 0;
+}
+
+/* Responsividade Básica */
+@media (max-width: 768px) {
+    .grid-info, .hero { flex-direction: column; grid-template-columns: 1fr; }
+    .tab-btn { padding: 10px 20px; flex: 1; }
+}
